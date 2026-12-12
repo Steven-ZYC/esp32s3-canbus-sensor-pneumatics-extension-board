@@ -1,4 +1,4 @@
-# esp32s3 canbus sensor penumatics extension board
+# esp32s3 canbus sensor pneumatics extension board
 
 这块扩展板配合 ESP32-S3 N16R8 使用，提供 **12 路 24 V 气动电磁阀输出、4 路光电门输入和经典 CAN 通信**。固件内置 Wi-Fi 热点和中文控制台，手机或电脑连接后即可逐路试阀、查看光电门触发次数和收发 CAN 帧。
 
@@ -29,7 +29,7 @@
 Arduino 要求项目文件夹和主程序同名。克隆时指定文件夹名，或下载后将文件夹改名为 `esp32-ext-pneu-sensor`。
 
 ```sh
-git clone https://github.com/Steven-ZYC/esp32s3-canbus-sensor-penumatics-extension-board.git esp32-ext-pneu-sensor
+git clone https://github.com/Steven-ZYC/esp32s3-canbus-sensor-pneumatics-extension-board.git esp32-ext-pneu-sensor
 ```
 
 1. 用 Arduino IDE 2 打开 [esp32-ext-pneu-sensor.ino](esp32-ext-pneu-sensor.ino)。选择 **ESP32S3 Dev Module**。固件已用 Arduino-ESP32 4.0.0 编译通过。
